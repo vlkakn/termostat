@@ -1,0 +1,14 @@
+# Kimlik bilgileri — public repo'ya gönderilmemeli
+secrets.h
+
+# Arduino derleme çıktıları
+build/
+*.hex
+*.elf
+*.bin
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+.DS_Store
